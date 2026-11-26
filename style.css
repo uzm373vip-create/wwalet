@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #080808;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    color: #d6a354;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #d6a354;
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(90deg, #000, #0008),
+    url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600')
+    center/cover;
+}
+
+.hero h1 {
+    font-size: 65px;
+    max-width: 650px;
+}
+
+.hero p {
+    color: #ccc;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6a354;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #d6a354;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #202020;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #d6a354;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.about {
+    background: #1b1b1b;
+    text-align: center;
+    line-height: 2;
+}
+
+.booking {
+    background: #181818;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    background: #252525;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #111;
+    color: white;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    padding: 16px;
+    background: #d6a354;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.contact {
+    text-align: center;
+    line-height: 2;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}
